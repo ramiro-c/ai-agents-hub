@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__tilth__tilth_search"
+    ]
+  }
+}
